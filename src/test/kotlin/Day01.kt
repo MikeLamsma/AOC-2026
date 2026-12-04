@@ -1,5 +1,5 @@
-import org.junit.jupiter.api.Test
 import util.readInputAsInt
+import kotlin.test.Test
 import kotlin.test.assertEquals
 
 private fun solve(
